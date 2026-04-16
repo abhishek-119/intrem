@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/2478501/IdeaProjects/intrem/src/test/java/org/example/SearchTest.java">
+        <classes>
+            <class name="org.example.SearchTest">
+                <methods>
+                    <include name="setVariables"/>
+                    <include name="checkForFeatureDisplay"/>
+                    <include name="checkTheStatusOfClicked"/>
+                    <include name="checkSelectedOption"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
